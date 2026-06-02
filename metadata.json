@@ -1,0 +1,6 @@
+{
+  "name": "Local Music Player",
+  "description": "A polished, elegant local music player supporting multiple audio formats, customizable file scanning, LRC lyrics, playlist management, and a gorgeous playing screen modeled with rich Material Design 3 styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
